@@ -12,7 +12,7 @@
   "fetch": [
     {
       "from": "https://github.com/igwtech/neocron-rpos-bitmap-scale/releases/download/v0.1.0/neocron-rpos-bitmap.addon32",
-      "extract": "none",
+      "extract": "",
       "files": [
         { "src": "neocron-rpos-bitmap.addon32", "dst": "neocron-rpos-bitmap.addon32" }
       ]
