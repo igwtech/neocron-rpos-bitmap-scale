@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.1] — 2026-05-09
+
+Launcher distribution polish — no functional changes.
+
+- `addon.json` now fetches `neocron-rpos-bitmap.addon32` from the v0.1.0
+  GitHub release artifact instead of expecting a locally-built copy
+  in `bin/`. End users can install via the launcher by pasting the
+  repo URL — no mingw-w64 build step required.
+- `bin/` stays in `.gitignore` (binaries live in the GitHub release).
+
 ## [0.1.0] — 2026-05-09
 
 Initial release. Phase 2C of the RPOS UI scaling tier.

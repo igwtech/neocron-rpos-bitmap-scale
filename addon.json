@@ -1,14 +1,22 @@
 {
   "id": "neocron-rpos-bitmap-scale",
   "name": "Neocron RPOS Bitmap UI Scaler",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Neocron Community",
-  "description": "ReShade Add-on Edition .addon32 that enlarges Neocron 2's RPOS HUD frames by 1.2x via D3D9 vertex-shader matrix override. Phase 2C of the RPOS UI scaling tier — pairs with neocron-rpos-scale (Phase 2A fonts + Phase 2B rpos.ini compensation). Default scale 1.2x; edit src/hud_scaler.cpp HUD_SCALE and rebuild for other factors. Edge HUD elements (top menu bar, bottom HP/STA/PSI bars, weapon selector) get clipped by uniform NDC scale around screen centre — documented limitation.",
+  "description": "ReShade Add-on Edition .addon32 that enlarges Neocron 2's RPOS HUD frames by 1.2x via D3D9 vertex-shader matrix override. Phase 2C of the RPOS UI scaling tier — pairs with neocron-rpos-scale (Phase 2A fonts + Phase 2B rpos.ini compensation). Default scale 1.2x; edit src/hud_scaler.cpp HUD_SCALE and rebuild for other factors. Edge HUD elements (top menu bar, bottom HP/STA/PSI bars, weapon selector) get clipped by uniform NDC scale around screen centre — documented limitation. v0.1.1: launcher-installable via fetch from GitHub release artifact (no local build required for end users).",
   "category": "ui",
   "tags": ["rpos", "hud", "ui", "scale", "reshade", "addon", "d3d9", "1080p"],
 
-  "files": [
-    { "src": "bin/neocron-rpos-bitmap.addon32", "dst": "neocron-rpos-bitmap.addon32" }
+  "files": [],
+
+  "fetch": [
+    {
+      "from": "https://github.com/igwtech/neocron-rpos-bitmap-scale/releases/download/v0.1.0/neocron-rpos-bitmap.addon32",
+      "extract": "none",
+      "files": [
+        { "src": "neocron-rpos-bitmap.addon32", "dst": "neocron-rpos-bitmap.addon32" }
+      ]
+    }
   ],
 
   "expects": ["neocronclient.exe", "d3d9.dll"],
